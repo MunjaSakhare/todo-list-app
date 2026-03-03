@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Todo-List-App</title>
+  </head>
+  <body>
+    <div class="todo-app">
+      <h1>📃 Todo List 📃</h1>
+      <div class="input-section">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Enter a task..."
+          autocomplete="off"
+        />
+        <button id="addTask" onclick="addTask()">Add</button>
+      </div>
+      <ul id="taskList">
+        <li>
+          <span class="content"> Buy groceries. </span
+          ><span class="btn">
+            <button class="btn-completed">
+              <i class="fa-solid fa-check"></i></button
+            ><button class="btn-delete">
+              <i class="fa-solid fa-minus"></i>
+            </button>
+          </span>
+        </li>
+        <li>
+          <span class="content"> Read a book. </span
+          ><span class="btn">
+            <button class="btn-completed">
+              <i class="fa-solid fa-check"></i></button
+            ><button class="btn-delete">
+              <i class="fa-solid fa-minus"></i>
+            </button>
+          </span>
+        </li>
+        <li>
+          <span class="content"> Go for a run. </span
+          ><span class="btn">
+            <button class="btn-completed">
+              <i class="fa-solid fa-check"></i></button
+            ><button class="btn-delete">
+              <i class="fa-solid fa-minus"></i>
+            </button>
+          </span>
+        </li>
+      </ul>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
